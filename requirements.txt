@@ -1,0 +1,3 @@
+numpy
+scipy
+tensorflow; python_version < "3.13"
